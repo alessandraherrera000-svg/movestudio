@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Move Studio</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+  <h1 class="logo">MOVE STUDIO</h1>
+
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#">Shop</a>
+    <a href="#">Categorías</a>
+  </nav>
+</header>
+
+<div class="carrito">
+   <span id="contador">0</span>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <h2>Pilates • Barre • Yoga</h2>
+    <p>Feel strong. Feel soft.</p>
+  </div>
+</section>
+
+<section class="categorias-pro">
+
+  <div class="cat-item">
+    <img src="imagenes/mats.jpeg">
+    <p>Mats</p>
+  </div>
+
+  <div class="cat-item">
+    <img src="imagenes/pesas.jpeg">
+    <p>Pesas</p>
+  </div>
+
+  <div class="cat-item">
+    <img src="imagenes/ropa 2.jpeg">
+    <p>Ropa</p>
+  </div>
+
+  <div class="cat-item">
+    <img src="imagenes/accesorios.jpeg">
+    <p>Accesorios</p>
+  </div>
+
+  <div class="cat-item">
+    <img src="imagenes/yoga.jpeg">
+    <p>Yoga</p>
+  </div>
+
+</section>
+
+<!-- CATEGORÍAS -->
+<section class="categorias">
+  <div class="categorias" onclick="filtrar('mats')">Mats</div>
+  <div class="categorias" onclick="filtrar('pesas')">Pesas</div>
+  <div class="categorias" onclick="filtrar('ropa')">Ropa</div>
+  <div class="categorias" onclick="filtrar('todo')">Todo</div>
+</section>
+
+<!-- PRODUCTOS -->
+<section class="productos">
+
+  <div class="card" data-cat="mats">
+    <img src="imagenes/mat 1.jpeg">
+    <h3>Yoga Mat</h3>
+    <p>$500</p>
+    <button onclick="agregar('Yoga Mat', 500)">Agregar</button>
+  </div>
+
+  <div class="card" data-cat="pesas">
+    <img src="imagenes/barre set.jpeg">
+    <h3>Barre Set</h3>
+    <p>$800</p>
+    <button onclick="agregar('Barre Set', 800)">Agregar</button>
+  </div>
+
+  <div class="card" data-cat="mats">
+    <img src="imagenes/pilates ring.jpeg">
+    <h3>Pilates Ring</h3>
+    <p>$350</p>
+    <button onclick="agregar('Pilates Ring', 350)">Agregar</button>
+  </div>
+
+  <div class="card" data-cat="ropa">
+    <img src="imagenes/ropa 1.jpeg">
+    <h3>Yoga Outfit</h3>
+    <p>$900</p>
+    <button onclick="agregar('Yoga Outfit', 900)">Agregar</button>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 MOVE STUDIO</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

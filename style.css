@@ -1,0 +1,156 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #fff;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+/* NAV */
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: black;
+}
+
+/* CARRITO */
+.carrito {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  background: black;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* HERO */
+.hero {
+  height: 300px;
+  background: pink;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* CATEGORÍAS */
+.categorias {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+  overflow-x: auto;
+}
+
+.cat {
+  background: #f5f5f5;
+  padding: 15px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cat:hover {
+  background: black;
+  color: white;
+}
+
+/* PRODUCTOS */
+.productos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  border: 1px solid #eee;
+  padding: 10px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+button {
+  background: black;
+  color: white;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.categorias-pro {
+  display: flex;
+  gap: 25px;
+  padding: 20px;
+  overflow-x: auto;
+  justify-content: center;
+}
+
+/* ocultar scroll feo */
+.categorias-pro::-webkit-scrollbar {
+  display: none;
+}
+
+.cat-item {
+  text-align: center;
+  min-width: 90px;
+  cursor: pointer;
+}
+
+/* IMAGEN REDONDA */
+.cat-item img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #f2f2f2;
+  padding: 10px;
+  transition: 0.3s;
+}
+
+/* HOVER */
+.cat-item:hover img {
+  transform: scale(1.1);
+}
+
+.cat-item p {
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: black;
+  color: white;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .productos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .productos {
+    grid-template-columns: 1fr;
+  }
+}
